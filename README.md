@@ -1,21 +1,39 @@
-# 💫 About Me:
-🧑‍🎓 I'm a 22-year-old Computer Engineer.<br>💻 Confident in C/C++, Java, Python, SQL, JavaScript, and Ruby.<br>🌱 Currently diving deep into Machine Learning 🤖 and Cybersecurity 🔒.<br>👀 Fascinated by Deep Learning, Algorithms, and Cryptography.
+# Hi, I'm Cristian Apostol
 
+**Computer Science master's student at Sapienza University of Rome, working on machine learning and cybersecurity.**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=CristianApost0L&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=CristianApost0L&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=CristianApost0L&theme=highcontrast&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Website](https://img.shields.io/badge/Website-cristianapost0l.github.io-111111?style=flat-square&logo=githubpages&logoColor=white)](https://cristianapost0l.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cristian%20Apostol-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristian-apostol-589423383/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--6008--8846-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-6008-8846)
+[![Email](https://img.shields.io/badge/Email-cri07.apo%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:cri07.apo@gmail.com)
+[![CV](https://img.shields.io/badge/CV-PDF-555555?style=flat-square&logo=readthedocs&logoColor=white)](https://cristianapost0l.github.io/pdf/cristian-apostol-cv.pdf)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=CristianApost0L&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## About
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=CristianApost0L&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🎓 **M.Sc. in Computer Science** at Sapienza University of Rome; B.Sc. in Engineering in Computer Science (2024).
+- 🇺🇸 **Visiting student** at the Institute for Intelligent Networked Systems (INSI), Northeastern University, Boston (Sep–Dec 2026), for my master's thesis.
+- 🔒 Focus: **machine learning for security**: detecting attacks with learned models, and building systems that stay secure as they grow.
+- 💼 **Open to internships and full-time roles** in ML engineering, security engineering and software engineering.
 
----
-[![](https://visitcount.itsvg.in/api?id=CristianApost0L&icon=0&color=0)](https://visitcount.itsvg.in)
+## Featured projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What it is | Stack |
+|---|---|---|
+| [**SQLi ML defense**](https://github.com/CristianApost0L/SQLi-ML-defense) | Web app vulnerable to in-band SQL injection (tautologies, end-of-line comments, piggybacked queries) with an ML detector (Bag-of-Words and TF-IDF features) that blocks injection attempts in real time. Basis of my [B.Sc. thesis](https://cristianapost0l.github.io/publications/sqli-ml-thesis/). | Python, scikit-learn, Pandas, Flask, SQL |
+| [**DunkZone**](https://github.com/dunkz0ne/website) | App for NBA fans: team and player statistics, articles from journalists and team managers, comments, user profiles and a store section. | Ruby on Rails, SQLite, NBA API |
+| [**Oscilloscope with ATmega 2560**](https://github.com/CristianApost0L/Oscilloscope-with-ATmega-2560) | Oscilloscope on an AVR microcontroller, streaming samples to a PC and plotting them with gnuplot. | C, AVR, serial |
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | C · C++ · Python · Java · SQL · Ruby |
+| **Machine learning** | PyTorch · TensorFlow / Keras · scikit-learn · NumPy · Pandas |
+| **Security** | Web application security · SQL injection detection and prevention · Cryptography fundamentals |
+| **Backend & data** | Ruby on Rails · PostgreSQL · MySQL |
+| **DevOps & cloud** | Linux · Bash · Docker · AWS · Git · GitHub Actions |
+| **Embedded** | AVR / ATmega 2560 · Arduino |
+
+## Get in touch
+
+The quickest way to reach me is [email](mailto:cri07.apo@gmail.com) or [LinkedIn](https://www.linkedin.com/in/cristian-apostol-589423383/). More about my work on [my website](https://cristianapost0l.github.io).
